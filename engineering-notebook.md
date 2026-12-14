@@ -95,3 +95,6 @@ one front wheel made a clicking sound when spinning.
 - Test even more for the Robo Rally
 
 ---------
+## Navigation
+
+[Home](index.md)
