@@ -5,7 +5,7 @@ Welcome to My Portfolio Hello! My name is IB.
 ## About Me
 Click here to learn more → [About Me](about.md)
 
-Go to my coding notebook → [Coding Notebook](notebook.md)
+Go to my Coding notebook → [Coding Notebook](notebook.md)
 
 Click here to go to my engineering notebook → [Engineering Notebook](engineering-notebook.md)
 
