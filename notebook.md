@@ -272,3 +272,7 @@ Blockquotes = Notes/Tips
 Collapsible = Hide/Show detail
 
 Keep it simple, consistent, and clear.
+
+## Navigation
+
+[Home](index.md)
